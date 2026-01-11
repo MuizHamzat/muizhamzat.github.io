@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A 3D physics game engine made by Muiz Hamzat for the 2025 Ubisoft NEXT Programming Competition.">
+    <title>3D Physics Engine | Muiz Hamzat</title>
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body class="case-page">
+    <div class="app-shell">
+        <aside class="console-rail" aria-label="Portfolio navigation">
+            <a class="console-mark" href="../index.html#home" aria-label="Muiz Hamzat, home"><span class="mark-glyph">M<span>/</span></span><span class="mark-caption">MH<br>ENGINEERING</span></a>
+            <button class="rail-toggle" type="button" aria-expanded="false" aria-controls="rail-navigation">MENU <span>+</span></button>
+            <nav class="rail-navigation" id="rail-navigation" aria-label="Main navigation">
+                <span class="rail-label">PORTFOLIO</span>
+                <a href="../index.html#home"><span class="nav-index">00</span> Overview</a>
+                <a href="../index.html#about"><span class="nav-index">01</span> About</a>
+                <a href="../index.html#projects" aria-current="location"><span class="nav-index">02</span> Projects</a>
+                <a href="../index.html#experience"><span class="nav-index">03</span> Experience</a>
+                <a href="../index.html#resume"><span class="nav-index">04</span> Resume</a>
+                <a href="../index.html#contact"><span class="nav-index">05</span> Contact</a>
+            </nav>
+            <div class="rail-status">
+                <span class="rail-label">EDUCATION</span>
+                <div class="status-line"><span>MECHATRONICS<br>ENGINEERING</span></div>
+                <small>MCMASTER UNIVERSITY<br>HAMILTON, ON</small>
+            </div>
+        </aside>
+        <main class="console-main">
+            <header class="console-topbar">
+                <div>MUIZ HAMZAT <span class="topbar-divider">/</span> PROJECT</div>
+                <div class="topbar-right"><span>GAME DEVELOPMENT</span><span>UBISOFT NEXT / 2025</span></div>
+            </header>
+            <section class="case-screen">
+                <div class="case-titlebar"><span>PROJECT 04 / 3D PHYSICS ENGINE</span><span>UBISOFT NEXT / PROGRAMMING COMPETITION</span></div>
+                <header class="case-hero">
+                    <img src="../assets/images/gameEngineCover.jpg" alt="Scene from the 3D physics game engine">
+                    <div class="case-hero-content">
+                        <a class="case-back" href="../index.html#projects">← BACK TO PROJECTS</a>
+                        <p class="system-eyebrow">SOFTWARE <span class="accent-slash">/</span> GAME ENGINEERING</p>
+                        <h1>3D Physics<br>Engine</h1>
+                        <p>A game engine with basic 3D rendering and physics, made as a submission to the 2025 Ubisoft NEXT Programming Competition.</p>
+                    </div>
+                </header>
+                <div class="case-meta-strip">
+                    <div><span>LANGUAGE</span><strong>C++</strong></div>
+                    <div><span>COMPETITION THEME</span><strong>Mini Golf</strong></div>
+                    <div><span>PROJECT TYPE</span><strong>Programming challenge</strong></div>
+                </div>
+                <div class="case-body-layout">
+                    <article class="case-article">
+                        <h2 id="brief">01 / Project brief</h2>
+                        <p>Ubisoft hosts a yearly Ubisoft NEXT competition where students make a submission for one of several categories. Since I already do game development as a hobby, I decided to enter the programming challenge.</p>
+                        <p>The challenge was to create a game engine in about two months using C++ and a minimal API provided by Ubisoft—essentially a minimal version of OpenGL—and then make a game in that engine. The theme was revealed two days before the deadline. In my year the theme was Mini Golf, so the engine needed to support things such as projectile motion.</p>
+                        <p>I could have made a 2D engine, which would have been much simpler, but I decided to make a 3D engine.</p>
+                        <h2 id="build">02 / Engine build</h2>
+                        <p>The project combined basic 3D rendering and 3D physics in a small C++ game engine. Building around the Mini Golf
+                            theme meant the engine needed to represent a 3D play space and support the motion of a ball after it was struck.
+                            I used object-oriented programming, matrix math, and an entity-component system to create the engine.</p>
+                        <figure class="case-figure">
+                            <img loading="lazy" src="../assets/images/gameEngineCover.jpg" alt="Visual from the 3D physics engine project">
+                            <figcaption>FIG. 02 / Project visual for the 3D physics engine.</figcaption>
+                        </figure>
+                        <p>The main
+                            components were a rendering engine that used simple lines drawn to the screen with matrix transformation, the
+                            game loop itself of aiming a ball into a hole that would spawn at a random position, and of course the Physics
+                            engine that allowed for the projectile motion of the ball.</p>
+                        <h2 id="learning">03 / What I learned</h2>
+                        <p>Choosing 3D made the project more ambitious, but gave me the opportunity to explore the foundations behind a game
+                            engine. The short timeline also meant connecting rendering, physics, and game design into one working submission.
+                            It was an interesting challenge overall, and I learned a lot from it. Here is a YouTube link to a recording of
+                            gameplay:</p>
+                        <a href="https://www.youtube.com/watch?v=vm_vbp4ZxXI"> Ubisoft NEXT 2025 Game Showcase</a>
+                    </article>
+                    <aside class="case-sidebar">
+                        <span>ON THIS PAGE</span>
+                        <a href="#brief">Project brief</a>
+                        <a href="#build">Engine build</a>
+                        <a href="#learning">What I learned</a>
+                        <span class="case-next">TOOLS &amp; SKILLS <span class="accent-slash">/</span> C++ · OPENGL · OOP · MATRIX MATH · ECS</span>
+                        <a class="case-next" href="robot-arm.html">NEXT PROJECT <span class="accent-slash">/</span> ROBOTIC ARM ↗</a>
+                    </aside>
+                </div>
+            </section>
+            <footer class="console-footer"><span>© 2026 MUIZ HAMZAT</span><span>3D PHYSICS ENGINE</span>
+                <a href="../index.html#projects">BACK TO PROJECTS ↑</a>
+            </footer>
+        </main>
+    </div>
+    <script src="../script.js"></script>
+</body>
+</html>

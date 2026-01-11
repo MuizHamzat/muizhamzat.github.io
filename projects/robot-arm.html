@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A robotic arm project I did in high school as an intro to robotics for myself.">
+    <title>Robotic Arm | Muiz Hamzat</title>
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body class="case-page">
+    <div class="app-shell">
+        <aside class="console-rail" aria-label="Portfolio navigation">
+            <a class="console-mark" href="../index.html#home" aria-label="Muiz Hamzat, home"><span class="mark-glyph">M<span>/</span></span><span class="mark-caption">MH<br>ENGINEERING</span></a>
+            <button class="rail-toggle" type="button" aria-expanded="false" aria-controls="rail-navigation">MENU <span>+</span></button>
+            <nav class="rail-navigation" id="rail-navigation" aria-label="Main navigation">
+                <span class="rail-label">PORTFOLIO</span>
+                <a href="../index.html#home"><span class="nav-index">00</span> Overview</a>
+                <a href="../index.html#about"><span class="nav-index">01</span> About</a>
+                <a href="../index.html#projects" aria-current="location"><span class="nav-index">02</span> Projects</a>
+                <a href="../index.html#experience"><span class="nav-index">03</span> Experience</a>
+                <a href="../index.html#resume"><span class="nav-index">04</span> Resume</a>
+                <a href="../index.html#contact"><span class="nav-index">05</span> Contact</a>
+            </nav>
+            <div class="rail-status">
+                <span class="rail-label">EDUCATION</span>
+                <div class="status-line"><span>MECHATRONICS<br>ENGINEERING</span></div>
+                <small>MCMASTER UNIVERSITY<br>HAMILTON, ON</small>
+            </div>
+        </aside>
+        <main class="console-main">
+            <header class="console-topbar">
+                <div>MUIZ HAMZAT <span class="topbar-divider">/</span> PROJECT</div>
+                <div class="topbar-right"><span>ROBOTICS</span><span>PERSONAL PROJECT</span></div>
+            </header>
+            <section class="case-screen">
+                <div class="case-titlebar"><span>PROJECT 05 / ROBOTIC ARM</span><span>JANURARY-MAY 2023</span></div>
+                <header class="case-hero">
+                    <img src="../assets/images/robotArmCoverImage.png" alt="Picure of robotic arm">
+                    <div class="case-hero-content">
+                        <a class="case-back" href="../index.html#projects">← BACK TO PROJECTS</a>
+                        <p class="system-eyebrow">ROBOTICS <span class="accent-slash">/</span> EMBEDDED SYSTEMS</p>
+                        <h1>ROBOTIC ARM</h1>
+                        <p>A personal project I did in my senior year of high school to get familiar with robotics.</p>
+                    </div>
+                </header>
+                <div class="case-meta-strip">
+                    <div><span>MICROCONTROLLER</span><strong>Arduino Uno</strong></div>
+                    <div><span>DEGREES OF FREDOM </span><strong>5 servos, 1 stepper motor</strong></div>
+                    <div><span>PROJECT TYPE</span><strong>Personal project</strong></div>
+                </div>
+                <div class="case-body-layout">
+                    <article class="case-article">
+                        <h2 id="brief">01 / Project brief</h2>
+                        <p>I had decided I wanted to go into robotics during my last year of high school, and since I mostly had
+                            experience with just programming at the time, I took on the endeavor of building a robotic arm. I got
+                            a lot of inspiriation for this project from a YouTube video I saw from the Youtuber Eben Kouao. Here's
+                            his <a href="https://youtu.be/F0ZvF-FbCr0"> video.</a>
+                        </p>
+                        <h2 id="build">02 / Development</h2>
+                        <p>Majority of the time for this project was taken up actually printing all the parts for the arm and assembling
+                            them, but I was also introduced to working with a microcontroller and actuators like servos. There was also
+                            programming the arm as well, but I was the most familiar with that area.
+                        </p>
+                        <p>I made a quick video explaining the whole project back in grade 12, so I'll just link that. Persoanlly, I
+                            feel a mix of pride and cringe watching this video back years later.
+                        </p>
+                        <iframe
+                            src="https://www.youtube.com/embed/q3-LR5oFFVA"
+                            title="Building a 3D Printed Robotic Arm"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture;"
+                            allowfullscreen>
+                        </iframe>
+                        <h2 id="learning">03 / What I learned</h2>
+                        <p>This was a daunting project for me back in high school, and I hoped that it would pay off in both
+                            experience and boosting my university applications. Other than getting a taste of embedded software
+                            and working with 3D printed parts, a major takeaway from this project was the fact that the servos I used for
+                            majority of the joints weren't strong enough to properly rotate the limbs connected to that joint, so while the
+                            arm is programmable in theory, only the claw and base actually work well in actuality since the claw is relatively
+                            light and I used a stepper motor for the base. I could have also 3D printed the limbs with less infill to make them
+                            lighter.
+                        </p>
+                    </article>
+                    <aside class="case-sidebar">
+                        <span>ON THIS PAGE</span>
+                        <a href="#brief">Project brief</a>
+                        <a href="#build">Development</a>
+                        <a href="#learning">What I learned</a>
+                        <span class="case-next">TOOLS &amp; SKILLS <span class="accent-slash">/</span> C · ARDUINO · 3D PRINTING</span>
+                        <a class="case-next" href="game-dev.html">NEXT PROJECT <span class="accent-slash">/</span> GAME DEV PROJECTS ↗</a>
+                    </aside>
+                </div>
+            </section>
+            <footer class="console-footer"><span>© 2026 MUIZ HAMZAT</span><span>ROBOTIC ARM</span>
+                <a href="../index.html#projects">BACK TO PROJECTS ↑</a>
+            </footer>
+        </main>
+    </div>
+    <script src="../script.js"></script>
+</body>
+</html>
